@@ -1,0 +1,97 @@
+
+/* 1. General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 40px;
+}
+
+/* 2. Main application container */
+.task-app {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* 3. Main heading */
+h1 {
+    color: #222;
+    text-align: center;
+}
+
+/* 4. Description */
+p {
+    color: #666;
+    text-align: center;
+}
+
+/* 5. Input section */
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+/* 6. Input field */
+.task-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* 7. Add Task button */
+.task-input button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 8. Button hover effect */
+.task-input button:hover {
+    background-color: #1d4ed8;
+}
+
+/* 9. Task section */
+.task-container {
+    margin-top: 30px;
+}
+
+/* Completed task styling */
+.completed {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Task list styling */
+.task-container ul {
+    padding: 0;
+    list-style: none;
+}
+
+.task-container li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* Delete button styling */
+.task-container li button {
+    margin-left: auto;
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
